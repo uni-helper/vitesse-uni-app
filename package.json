@@ -3,7 +3,7 @@
   "type": "module",
   "version": "0.0.0",
   "private": true,
-  "packageManager": "pnpm@12.21.0",
+  "packageManager": "pnpm@12.26.0",
   "license": "MIT",
   "scripts": {
     "dev": "unh dev",
@@ -37,7 +37,7 @@
     "@vueuse/core": "^12.8.2",
     "vue": "~3.4.38",
     "vue-i18n": "^9.14.5",
-    "vue-router": "^5.5.1"
+    "vue-router": "^5.6.1"
   },
   "devDependencies": {
     "@antfu/eslint-config": "^10.0.0",
@@ -49,32 +49,32 @@
     "@dcloudio/vite-plugin-uni": "3.0.0-5030420261029002",
     "@iconify-json/carbon": "^1.2.30",
     "@mini-types/alipay": "^3.0.14",
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "@uni-helper/eslint-config": "^0.8.0",
     "@uni-helper/plugin-uni": "^0.1.2",
     "@uni-helper/unh": "^0.5.2",
     "@uni-helper/uni-types": "^1.5.0",
-    "@uni-helper/unocss-preset-uni": "^0.7.0",
+    "@uni-helper/unocss-preset-uni": "^0.8.0",
     "@uni-helper/vite-plugin-uni-layouts": "^0.3.1",
     "@uni-helper/vite-plugin-uni-manifest": "^0.7.0",
-    "@uni-helper/vite-plugin-uni-middleware": "^0.1.2",
+    "@uni-helper/vite-plugin-uni-middleware": "^0.1.3",
     "@uni-helper/vite-plugin-uni-pages": "^0.6.3",
     "@uni-helper/vite-plugin-uni-platform": "^0.2.2",
     "@uni-helper/vite-plugin-uni-platform-modifier": "^0.2.0",
-    "@unocss/eslint-config": "~66.13.0",
+    "@unocss/eslint-config": "~66.14.0",
     "@vue/runtime-core": "~3.4.38",
     "@vue/tsconfig": "^0.9.1",
-    "eslint": "^10.15.0",
-    "lint-staged": "^17.6.1",
+    "eslint": "^10.16.0",
+    "lint-staged": "^17.7.0",
     "miniprogram-api-typings": "^5.3.1",
     "simple-git-hooks": "^2.14.0",
     "typescript": "~6.0.3",
-    "unocss": "~66.13.0",
+    "unocss": "~66.14.0",
     "vite": "^5.4.21",
     "vite-plugin-uni-polyfill": "^0.1.0",
     "vitest": "~4.0.18",
     "vitest-environment-uniapp": "^0.0.5",
-    "vue-tsc": "^3.3.14"
+    "vue-tsc": "^3.4.1"
   },
   "simple-git-hooks": {
     "pre-commit": "pnpm lint-staged"
