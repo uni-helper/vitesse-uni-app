@@ -2,7 +2,6 @@ minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - '@uni-helper/unh@0.5.2'
   - '@uni-helper/uni-pages-types@0.6.3'
-  - '@uni-helper/vite-plugin-uni-layouts@0.3.1'
   - '@uni-helper/vite-plugin-uni-pages@0.6.3'
 
 trustPolicy: off
