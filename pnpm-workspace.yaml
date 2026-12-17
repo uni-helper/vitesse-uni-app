@@ -1,8 +1,15 @@
 minimumReleaseAgeExcludePrune: true
 minimumReleaseAgeExclude:
   - '@uni-helper/unh@0.5.2'
-  - '@uni-helper/uni-pages-types@0.6.3'
-  - '@uni-helper/vite-plugin-uni-pages@0.6.3'
+  - '@uni-helper/uni-pages-types@0.7.0'
+  - '@uni-helper/vite-plugin-uni-pages@0.7.0'
+  - '@uni-helper/uni-manifest-types@0.8.0'
+  - '@uni-helper/uni-use@0.21.1'
+  - '@uni-helper/vite-plugin-uni-layouts@0.5.0'
+  - '@uni-helper/vite-plugin-uni-manifest@0.8.0'
+  - '@uni-helper/vite-plugin-uni-middleware@0.2.0'
+  - '@uni-helper/vite-plugin-uni-platform-modifier@0.3.0'
+  - '@uni-helper/vite-plugin-uni-platform@0.3.0'
 
 trustPolicy: off
 shellEmulator: true
